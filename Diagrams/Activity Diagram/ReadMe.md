@@ -1,7 +1,7 @@
 # 🔄 Activity Diagram — College Communication System
 
 <p align="center">
-  <img src="Activity.drawio.png" alt="College Communication System Activity Diagram" width="85%">
+  <img src="Activity.drawio.png" alt="College Communication System Activity Diagram" width="25%">
 </p>
 
 <p align="center">
