@@ -1,10 +1,10 @@
 # College-Communication-System
 The College Communication System is a secure, centralized platform that unifies announcements, messaging, and course updates in a single environment. It replaces fragmented channels such as social media groups and email with one official, reliable channel for students, instructors, and administration
 <p align="center">
-  <img src="GUI/Logos/logo.png" width="120" alt="CampusConnect logo">
+  <img src="GUI/Logos and LICENSE/logo.png" width="120" alt="CSS logo">
 </p>
 
-<h1 align="center">CampusConnect</h1>
+<h1 align="center">CSS</h1>
 
 <p align="center">Every notice, every class, one place.</p>
 
@@ -17,4 +17,4 @@ The College Communication System is a secure, centralized platform that unifies 
 
 ## License
 
-Released under the [MIT License](GUI/Logos/LICENSE).
+Released under the [MIT License](GUI/Logos and LICENSE/LICENSE).
