@@ -94,10 +94,6 @@ Department of Network Technology
 </table>
 
 **Supervisor:** Dr. Walaa Abdelaal  
-**Teaching Assistant:** Nada Hamdy
-
 ## 📄 License
-
-Released under the [MIT License](GUI/LICENSE).
 
 Released under the [MIT License](GUI/LICENSE).
