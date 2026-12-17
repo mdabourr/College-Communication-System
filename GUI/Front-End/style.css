@@ -1,0 +1,50 @@
+/* نظام تواصل كلية الحاسبات والمعلومات - الأنماط */
+:root{--bg:#EDF1F6;--sf:#fff;--ink:#14213D;--mu:#5B6783;--ln:#D9E0EA;--br:#14213D;--ac:#2F5BEA;--as:#E3EAFD;--wn:#F2B134;--ok:#1E9E6A;--er:#D64545;--bb:#E8EDF4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E1424;--sf:#18203A;--ink:#E8ECF6;--mu:#9AA6C4;--ln:#2A3556;--br:#0A0F1D;--ac:#6E90FF;--as:#232F5A;--bb:#222C4B;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0E1424;--sf:#18203A;--ink:#E8ECF6;--mu:#9AA6C4;--ln:#2A3556;--br:#0A0F1D;--ac:#6E90FF;--as:#232F5A;--bb:#222C4B;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 "IBM Plex Sans Arabic",Tahoma,Arial,sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--wn);outline-offset:2px}
+.app{display:grid;grid-template-columns:240px 1fr;min-height:100vh}
+aside{background:var(--br);color:#fff;padding:18px 12px;display:flex;flex-direction:column;gap:4px;position:sticky;top:0;height:100vh;overflow:auto}
+.logo{font-weight:700;font-size:16px;margin:0 6px 12px;display:flex;gap:10px;align-items:center}
+.logo i{width:36px;height:36px;border-radius:10px;background:var(--wn);color:#14213D;display:grid;place-items:center;font-style:normal;flex:none}
+aside nav button{display:block;width:100%;background:none;border:0;color:#C5CEE6;padding:9px 12px;border-radius:10px;text-align:right}
+aside nav button:hover{background:rgba(255,255,255,.08)}aside nav button.on{background:var(--ac);color:#fff}
+.me{margin-top:auto;padding:10px;font-size:13px;color:#C5CEE6;border-top:1px solid #2c3a63}
+.me button{margin-top:6px;width:100%;padding:7px;border-radius:8px;border:1px solid #3a4770;background:none;color:#fff}
+main{padding:20px 26px;max-width:1180px;width:100%}
+h1{font-size:23px;margin:0 0 16px}h2{font-size:17px;margin:0 0 10px}
+.top{display:flex;align-items:center;gap:12px}.menu{display:none;background:var(--sf);border:1px solid var(--ln);border-radius:10px;padding:6px 12px;margin-bottom:16px}
+.pn{background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:16px;margin-bottom:14px}
+.g{display:grid;gap:14px}.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}.g4{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
+.st b{display:block;font-size:26px}.st span,.mu{color:var(--mu);font-size:13px}
+.btn{background:var(--ac);color:#fff;border:0;border-radius:10px;padding:8px 16px;font-weight:500}.btn.gh{background:var(--as);color:var(--ac)}.btn.rd{background:#FBE3E3;color:var(--er)}
+input,select,textarea{padding:9px 12px;border-radius:10px;border:1px solid var(--ln);background:var(--bg);max-width:100%}
+.f{display:grid;gap:10px}.f input,.f select,.f textarea{width:100%}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.wrap{overflow-x:auto}.tbl{border-collapse:collapse;width:100%;min-width:700px}
+.tbl th,.tbl td{border:1px solid var(--ln);padding:7px;font-size:13px;vertical-align:top;text-align:center}.tbl th{background:var(--bg)}
+.tbl.l td,.tbl.l th{text-align:right;min-width:0}
+.cell{background:var(--as);color:var(--ac);border-radius:8px;padding:4px 8px;margin-bottom:4px;text-align:right}
+.cell.sec{border-inline-start:4px solid var(--wn)}.cell small{display:block;opacity:.85}
+.item{padding:10px 0;border-bottom:1px solid var(--ln)}.item:last-child{border:0}
+.tag{display:inline-block;font-size:12px;padding:1px 10px;border-radius:99px;background:var(--as);color:var(--ac)}
+.free{color:var(--ok);font-size:12px}
+.bar{height:8px;border-radius:9px;background:var(--bg);overflow:hidden}.bar i{display:block;height:100%;background:var(--ac)}
+.chat{display:grid;grid-template-columns:240px 1fr;gap:0;padding:0;overflow:hidden;height:440px}
+.cl{overflow:auto;border-inline-end:1px solid var(--ln)}.cl button{display:block;width:100%;text-align:right;background:none;border:0;border-bottom:1px solid var(--ln);padding:10px 12px}.cl button.on{background:var(--as)}
+.cv{display:flex;flex-direction:column;min-width:0}.ms{flex:1;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:6px}
+.m{max-width:75%;padding:7px 12px;border-radius:12px 12px 12px 3px;background:var(--bb);align-self:flex-start}.m.me2{align-self:flex-end;background:var(--ac);color:#fff;border-radius:12px 12px 3px 12px}
+.sd{display:flex;gap:8px;padding:10px;border-top:1px solid var(--ln)}.sd input{flex:1}
+.login{min-height:100vh;display:grid;place-items:center;padding:16px}.login .pn{width:100%;max-width:400px}
+.toast{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:var(--ink);color:var(--sf);padding:10px 20px;border-radius:10px;opacity:0;pointer-events:none;transition:opacity .25s;z-index:50}.toast.show{opacity:1}
+@media (max-width:900px){.app{grid-template-columns:1fr}aside{position:fixed;inset:0 0 0 auto;width:250px;z-index:20;transform:translateX(100%);transition:transform .25s}aside.open{transform:none}.menu{display:block}.g2{grid-template-columns:1fr}main{padding:14px}.chat{grid-template-columns:1fr;height:auto}.cl{max-height:140px}.ms{height:300px}}
+.hero{background:linear-gradient(135deg,var(--ac),#14213D);color:#fff;border-radius:16px;padding:20px 24px;margin-bottom:14px}.hero b{font-size:22px}.hero .cd{font-size:30px;font-weight:700;margin-top:6px}
+.alert{border-radius:12px;padding:10px 14px;margin-bottom:10px;background:#FFF1D1;color:#6b4a00;border:1px solid var(--wn)}.alert.er{background:#FBE3E3;color:#9b1c1c;border-color:var(--er)}
+.bd{background:var(--wn);color:#14213D;border-radius:99px;padding:0 8px;font-size:12px;font-weight:700;margin-inline-start:6px}.urg{border-inline-start:4px solid var(--er);padding-inline-start:10px}code{background:var(--bg);padding:1px 8px;border-radius:6px}
+#vw{position:fixed;inset:0;z-index:100;background:var(--bg);display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px)}.vh{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;background:var(--sf);border-bottom:1px solid var(--ln);gap:10px}.vb{flex:1;overflow:auto;padding:16px}.doc{background:var(--sf);padding:16px;border-radius:10px}.vb table{border-collapse:collapse}.vb td,.vb th{border:1px solid var(--ln);padding:4px 8px}
+html[dir=ltr] aside nav button,html[dir=ltr] .cell,html[dir=ltr] .cl button,html[dir=ltr] .tbl.l td,html[dir=ltr] .tbl.l th{text-align:left}
+@media (max-width:900px){html[dir=ltr] aside{inset:0 auto 0 0;transform:translateX(-100%)}html[dir=ltr] aside.open{transform:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
